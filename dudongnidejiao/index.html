@@ -1,0 +1,753 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>脚掌_脚掌护理与训练方法_脚掌健康养护指南</title>
+<meta name="description" content="脚掌健康养护中心，专注脚掌护理、足弓训练、足底皮肤管理与鞋履适配，提供脚掌自测、日常护理步骤与训练方案。">
+<meta name="keywords" content="脚掌,脚掌护理,脚掌训练,足弓,足底">
+<meta name="theme-color" content="#1f6f6a">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f6f6a;
+  --brand-dark:#134f4b;
+  --brand-light:#e6f3f1;
+  --accent:#c97b3c;
+  --accent-light:#fdf1e4;
+  --ink:#20302f;
+  --ink-soft:#5a6c6a;
+  --line:#d3e0de;
+  --bg:#f5faf9;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(19,79,75,.08);
+  --maxw:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible,.card:focus-visible{
+  outline:3px solid var(--accent);
+  outline-offset:2px;
+  border-radius:6px;
+}
+.wrap{width:min(92%,var(--maxw));margin-inline:auto}
+section{padding:clamp(2.4rem,6vw,4.6rem) 0}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4.4vw,2.7rem);letter-spacing:.02em}
+h2{font-size:clamp(1.35rem,3vw,2rem);color:var(--brand-dark)}
+h3{font-size:clamp(1.05rem,2vw,1.25rem)}
+p{margin:0 0 1em}
+.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:var(--ink-soft)}
+.eyebrow{
+  display:inline-block;font-size:.82rem;letter-spacing:.18em;
+  color:var(--accent);background:var(--accent-light);
+  padding:.25rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(245,250,249,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.2rem;color:var(--brand-dark);letter-spacing:.06em}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;display:grid;place-items:center;
+  background:linear-gradient(140deg,var(--brand),#2f9b92);color:#fff;font-size:.9rem;font-weight:700;
+}
+nav ul{list-style:none;display:flex;gap:.3rem;margin:0;padding:0;align-items:center}
+nav a{
+  display:block;padding:.5rem .78rem;border-radius:9px;color:var(--ink);
+  font-size:.95rem;font-weight:500;transition:background .25s,color .25s;
+}
+nav a:hover,nav a.active{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:9px;
+  padding:.35rem .7rem;font-size:1.1rem;color:var(--brand-dark);cursor:pointer;
+}
+
+/* Hero */
+.hero{
+  background:linear-gradient(160deg,#e6f3f1 0%,#f5faf9 55%,#fdf1e4 100%);
+  padding:clamp(2.6rem,7vw,5rem) 0 clamp(2rem,5vw,3.4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.hero h1 span{color:var(--brand)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border:none;cursor:pointer;
+  padding:.72rem 1.35rem;border-radius:999px;font-size:.96rem;font-weight:600;
+  transition:transform .22s,box-shadow .22s,background .22s;font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(31,111,106,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand-dark);border:1px solid var(--line)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);text-decoration:none}
+.hero-figure{border-radius:22px;overflow:hidden;box-shadow:var(--shadow);background:#fff}
+.hero-figure figcaption{padding:.7rem 1rem;font-size:.85rem;color:var(--ink-soft);background:#fff}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.8rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:.9rem 1rem;text-align:center}
+.stat b{display:block;font-size:1.4rem;color:var(--brand);font-weight:800}
+.stat span{font-size:.82rem;color:var(--ink-soft)}
+
+/* Cards */
+.grid{display:grid;gap:1.2rem}
+.g3{grid-template-columns:repeat(auto-fit,minmax(255px,1fr))}
+.g2{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.35rem;transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd8d4}
+.card h3{margin-bottom:.4rem;color:var(--brand-dark)}
+.card p{color:var(--ink-soft);font-size:.95rem;margin-bottom:0}
+.card .tag{
+  display:inline-block;font-size:.74rem;letter-spacing:.08em;color:var(--brand);
+  background:var(--brand-light);padding:.18rem .6rem;border-radius:6px;margin-bottom:.6rem;
+}
+
+/* Filter */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.42rem 1rem;border-radius:999px;cursor:pointer;font-size:.9rem;font-family:inherit;
+  transition:all .22s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.card.hide{display:none}
+.search-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.search-row input{
+  flex:1 1 240px;padding:.65rem 1rem;border:1px solid var(--line);border-radius:999px;
+  font-size:.95rem;font-family:inherit;color:var(--ink);background:#fff;
+}
+.search-hint{font-size:.88rem;color:var(--ink-soft);margin:-.4rem 0 1rem}
+
+/* Steps */
+.steps{counter-reset:s;display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.step{position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1.3rem 1.2rem}
+.step::before{
+  counter-increment:s;content:counter(s);
+  position:absolute;top:-14px;left:1.2rem;width:30px;height:30px;border-radius:50%;
+  background:var(--accent);color:#fff;display:grid;place-items:center;font-weight:700;font-size:.9rem;
+}
+.step h3{margin-top:.3rem;font-size:1.05rem}
+.step p{font-size:.93rem;color:var(--ink-soft);margin:0}
+
+/* Split blocks */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,2.8rem);align-items:center}
+.split img{border-radius:18px;box-shadow:var(--shadow)}
+.checklist{list-style:none;padding:0;margin:.8rem 0 0}
+.checklist li{position:relative;padding-left:1.7rem;margin-bottom:.6rem;color:var(--ink-soft);font-size:.96rem}
+.checklist li::before{
+  content:"";position:absolute;left:0;top:.55em;width:.7rem;height:.7rem;border-radius:50%;
+  background:var(--brand);opacity:.85;
+}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;max-width:860px}
+details.item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+details.item summary{
+  cursor:pointer;padding:1rem 1.2rem;font-weight:600;color:var(--brand-dark);
+  list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+details.item summary::-webkit-details-marker{display:none}
+details.item summary::after{content:"+";font-size:1.3rem;color:var(--accent);transition:transform .25s}
+details.item[open] summary::after{transform:rotate(45deg)}
+details.item .answer{padding:0 1.2rem 1.1rem;color:var(--ink-soft);font-size:.95rem}
+
+/* Actions */
+.action-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem}
+.mini{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.5rem 1.05rem;
+  cursor:pointer;font-size:.9rem;font-family:inherit;color:var(--ink-soft);
+  display:inline-flex;align-items:center;gap:.4rem;transition:all .22s;
+}
+.mini:hover{border-color:var(--brand);color:var(--brand-dark);transform:translateY(-1px)}
+.mini.liked{background:var(--accent-light);border-color:var(--accent);color:#9a5a22}
+.mini.saved{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark)}
+
+/* Footer */
+footer.site{background:#123f3c;color:#cfe4e1;padding:2.6rem 0 1.4rem;margin-top:1rem}
+footer.site h4{color:#fff;margin:0 0 .7rem;font-size:1rem}
+footer.site a{color:#cfe4e1}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.foot-grid p,.foot-grid li{font-size:.9rem;color:#a9c8c4}
+.foot-grid ul{list-style:none;padding:0;margin:0}
+.foot-grid li{margin-bottom:.45rem}
+.copy{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.83rem;color:#8fb2ae;text-align:center}
+
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand-dark);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:120;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(18,63,60,.55);display:none;
+  place-items:center;z-index:130;padding:1rem;
+}
+.modal.open{display:grid}
+.modal-box{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.6rem;
+  box-shadow:0 20px 60px rgba(0,0,0,.3);max-height:85vh;overflow:auto;
+}
+.modal-box h3{color:var(--brand-dark)}
+.modal-box p{color:var(--ink-soft);font-size:.95rem}
+.modal-close{float:right;border:none;background:none;font-size:1.4rem;cursor:pointer;color:var(--ink-soft);line-height:1}
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  display:none;place-items:center;box-shadow:0 8px 20px rgba(19,79,75,.3);z-index:110;
+}
+#toTop.show{display:grid}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  header.site nav{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);padding:.6rem 0;box-shadow:var(--shadow)}
+  header.site nav.open{display:block}
+  nav ul{flex-direction:column;align-items:stretch;gap:0}
+  nav a{padding:.75rem 1.2rem;border-radius:0}
+  .stats{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .bar{position:relative}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site" id="top">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="脚掌首页">
+      <span class="mark" aria-hidden="true">掌</span>
+      <span>脚掌</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="打开导航菜单" aria-expanded="false">☰</button>
+    <nav id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro" class="active">认识脚掌</a></li>
+        <li><a href="#care">护理方法</a></li>
+        <li><a href="#train">足弓训练</a></li>
+        <li><a href="#shoes">鞋履适配</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">预约咨询</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" aria-labelledby="hero-title">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">脚掌健康养护中心</span>
+      <h1 id="hero-title">读懂你的<span>脚掌</span>，让每一步都稳而舒适</h1>
+      <p class="lead">脚掌是全身与地面唯一的接触面，承载体重、缓冲冲击、传递力量。我们把脚掌护理、足弓训练与鞋履适配整合成一套可执行的日常方案，帮助你从了解脚掌形状开始，逐步改善足底疲劳、皮肤干燥与行走姿态问题。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#care">查看脚掌护理步骤</a>
+        <a class="btn btn-ghost" href="#train">进入足弓训练</a>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>26</b><span>块足骨构成脚掌</span></div>
+        <div class="stat"><b>33</b><span>个关节参与行走</span></div>
+        <div class="stat"><b>3</b><span>大足弓区段解析</span></div>
+      </div>
+    </div>
+    <figure class="hero-figure">
+      <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=900&q=80" alt="赤脚站立在浅色地面上，展示脚掌与地面接触的稳定状态" loading="lazy" width="900" height="600">
+      <figcaption>脚掌与地面接触的面积分布，直接影响行走时的稳定感。</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- INTRO -->
+<section id="intro" aria-labelledby="intro-title">
+  <div class="wrap">
+    <span class="eyebrow">认识脚掌</span>
+    <h2 id="intro-title">脚掌结构与功能：为什么它值得被认真对待</h2>
+    <p class="lead">脚掌并不是一块平面的肉垫。它由骨骼、韧带、筋膜与脂肪垫共同组成，形成内侧纵弓、外侧纵弓和横弓三个支撑区段。走路时，脚掌先以脚跟触地，再由外侧向前滚动，最后通过前脚掌与脚趾蹬离地面。任何一个区段的支撑力下降，都会让其他部位代为承担压力。</p>
+    <div class="grid g3" style="margin-top:1.6rem">
+      <article class="card">
+        <span class="tag">内侧纵弓</span>
+        <h3>缓冲与回弹的核心</h3>
+        <p>内侧纵弓由足舟骨、跟骨与跖骨形成弧度，配合足底筋膜吸收落地冲击。脚掌内侧长期受压或筋膜紧张时，早起第一步容易感到僵硬。</p>
+      </article>
+      <article class="card">
+        <span class="tag">外侧纵弓</span>
+        <h3>稳定与传力通道</h3>
+        <p>外侧纵弓较低、刚性更强，负责把身体重量从脚跟平稳传向前脚掌。外侧边缘出现硬茧，往往提示落地轨迹偏外或鞋底外缘过薄。</p>
+      </article>
+      <article class="card">
+        <span class="tag">横弓</span>
+        <h3>前脚掌的横向支撑</h3>
+        <p>横弓横跨五个跖骨头，维持前脚掌的宽度弹性。鞋头过窄会挤压横弓，使趾间与跖骨头下方承受额外摩擦，脚掌前部因此变得敏感。</p>
+      </article>
+    </div>
+    <p style="margin-top:1.6rem">理解脚掌分区之后，护理与训练才有针对性。我们建议先用湿脚印法观察足弓形态：把脚掌沾水后踩在纸上，若中间连接处很宽，提示内侧纵弓偏低；若连接处几乎断开，则提示足弓偏高。这个简单观察可以帮助你选择更合适的鞋垫与训练重点。</p>
+  </div>
+</section>
+
+<!-- CARE / FILTER -->
+<section id="care" aria-labelledby="care-title">
+  <div class="wrap">
+    <span class="eyebrow">脚掌护理</span>
+    <h2 id="care-title">脚掌护理方案：按需求筛选适合你的日常方法</h2>
+    <p class="lead">脚掌皮肤角质层厚、汗腺密集，又长期被鞋袜包裹，护理重点在于清洁、保湿、去角与减压。下面按人群与场景整理了可长期执行的方法，点击标签或输入关键词即可筛选。</p>
+
+    <div class="search-row">
+      <label for="careSearch" class="sr-only" style="position:absolute;left:-9999px">搜索脚掌护理项目</label>
+      <input id="careSearch" type="search" placeholder="输入关键词，例如：干燥、硬茧、运动、儿童" autocomplete="off">
+    </div>
+    <div class="filters" role="group" aria-label="脚掌护理标签筛选">
+      <button class="chip active" data-filter="all">全部</button>
+      <button class="chip" data-filter="dry">干燥脱皮</button>
+      <button class="chip" data-filter="callus">硬茧角质</button>
+      <button class="chip" data-filter="sport">运动人群</button>
+      <button class="chip" data-filter="child">儿童脚掌</button>
+      <button class="chip" data-filter="sweat">出汗异味</button>
+    </div>
+    <p class="search-hint" id="careHint" aria-live="polite">当前显示全部 6 项脚掌护理内容。</p>
+
+    <div class="grid g3" id="careGrid">
+      <article class="card" data-tags="dry callus">
+        <span class="tag">基础护理</span>
+        <h3>温水浸泡与轻搓角质</h3>
+        <p>水温控制在 38℃ 左右，浸泡 8 至 10 分钟即可。脚掌角质吸水变软后，用细砂板沿同一方向轻搓，避免来回用力，也不要撕扯脱皮边缘。</p>
+      </article>
+      <article class="card" data-tags="dry">
+        <span class="tag">保湿</span>
+        <h3>夜间足底保湿封包</h3>
+        <p>洗后擦干脚掌，涂抹含尿素或甘油的足霜，再套上棉袜停留 30 分钟。连续两周可明显改善脚跟与前脚掌的干裂感，注意趾缝保持干燥。</p>
+      </article>
+      <article class="card" data-tags="callus">
+        <span class="tag">减压</span>
+        <h3>硬茧位置与压力来源</h3>
+        <p>硬茧是脚掌对持续摩擦的自我保护。处理硬茧前先找原因：鞋底是否磨偏、鞋垫是否塌陷、步态是否偏外。单纯削薄而忽略压力来源，硬茧会反复出现。</p>
+      </article>
+      <article class="card" data-tags="sport">
+        <span class="tag">运动人群</span>
+        <h3>跑前跑后的脚掌检查</h3>
+        <p>跑后检查脚掌是否有热点、起泡与小裂口，及时更换吸湿速干袜。每周安排一次小腿与足底筋膜放松，可减少前脚掌持续紧绷。</p>
+      </article>
+      <article class="card" data-tags="child">
+        <span class="tag">儿童脚掌</span>
+        <h3>儿童脚掌生长观察</h3>
+        <p>儿童脚掌脂肪垫较厚、足弓尚未定型，选鞋时优先考虑鞋头宽度与前掌弯折点。每 3 至 4 个月复测一次脚长，避免鞋码长期偏小。</p>
+      </article>
+      <article class="card" data-tags="sweat">
+        <span class="tag">清爽</span>
+        <h3>出汗与异味管理</h3>
+        <p>脚掌汗腺密度高，建议两双鞋轮换穿着并保持通风。袜口与趾缝要擦干再穿鞋，必要时使用吸汗鞋垫，减少潮湿环境带来的不适。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- TRAINING STEPS -->
+<section id="train" aria-labelledby="train-title">
+  <div class="wrap">
+    <span class="eyebrow">足弓训练</span>
+    <h2 id="train-title">脚掌训练四步法：从感知到力量</h2>
+    <p class="lead">脚掌训练的目标不是把足弓练得越高越好，而是让脚掌具备可控的支撑与缓震能力。以下四步按顺序进行，每次约 12 分钟，每周 3 至 4 次，动作以无痛为前提。</p>
+    <div class="steps">
+      <div class="step">
+        <h3>感知落地</h3>
+        <p>赤脚站立，缓慢把重量从脚跟移到前脚掌，再回到外侧边缘。用 60 秒感受脚掌三个支撑区的接触变化，避免脚趾蜷缩抓地。</p>
+      </div>
+      <div class="step">
+        <h3>脚趾展开</h3>
+        <p>坐姿下主动把五个脚趾分开，保持 5 秒后完全放松，重复 10 次。这一步训练脚掌前部的横向控制，改善趾间挤压感。</p>
+      </div>
+      <div class="step">
+        <h3>短足练习</h3>
+        <p>坐姿或站姿，在不卷曲脚趾的前提下把前脚掌向脚跟方向轻拉，像把脚掌“缩短”。保持 6 秒，重复 8 至 10 次，感受内侧纵弓轻微抬起。</p>
+      </div>
+      <div class="step">
+        <h3>单脚稳定</h3>
+        <p>扶墙单脚站立 20 秒，保持脚掌三点均匀受力。熟练后可闭眼或站在软垫上，重点观察脚掌是否出现内侧塌陷与外侧过度挤压。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SPLIT / SHOES -->
+<section id="shoes" aria-labelledby="shoes-title">
+  <div class="wrap split">
+    <div>
+      <span class="eyebrow">鞋履适配</span>
+      <h2 id="shoes-title">鞋履如何影响脚掌受力</h2>
+      <p>一双合适的鞋，应当让脚掌自然舒展而不是被包裹定型。选鞋时关注三个位置：鞋头空间、前掌弯折点与前跟落差。鞋头过窄会挤压横弓，弯折点与跖趾关节不一致会让脚掌在行走中不断滑动，而落差过大则会让前脚掌承担更多下坡冲击。</p>
+      <ul class="checklist">
+        <li>下午试鞋：脚掌在活动后会略微变长变宽。</li>
+        <li>站立检查：最长的脚趾与鞋头之间预留约一指宽度。</li>
+        <li>弯折测试：鞋底弯折点应位于前脚掌自然弯折处。</li>
+        <li>鞋垫替换：扁平或塌陷的鞋垫及时更换，避免压力集中。</li>
+      </ul>
+      <div class="action-bar">
+        <button class="mini" id="likeBtn" type="button" aria-pressed="false">♥ 有帮助 <span id="likeCount">128</span></button>
+        <button class="mini" id="saveBtn" type="button" aria-pressed="false">☆ 收藏本页</button>
+        <button class="mini" id="copyBtn" type="button">🔗 复制链接</button>
+        <button class="mini" id="shareBtn" type="button">↗ 分享给朋友</button>
+      </div>
+    </div>
+    <figure style="margin:0">
+      <img src="https://images.unsplash.com/photo-1460353581641-37baddab0fa2?auto=format&fit=crop&w=900&q=80" alt="运动鞋与白色袜子摆放整齐，展示适合脚掌活动的鞋头与前掌弯折结构" loading="lazy" width="900" height="700">
+    </figure>
+  </div>
+</section>
+
+<!-- DETAIL SECTION -->
+<section aria-labelledby="detail-title">
+  <div class="wrap">
+    <span class="eyebrow">日常观察</span>
+    <h2 id="detail-title">脚掌信号解读与养护节奏</h2>
+    <div class="grid g2">
+      <article class="card">
+        <h3>脚掌发热与疲劳感</h3>
+        <p>长时间站立后前脚掌发热，常见于横弓受压与鞋底过硬。建议缩短连续站立时间、增加鞋垫缓震，并在晚间做脚掌滚球放松。若热感持续并不对称，应记录出现的时间与活动量。</p>
+      </article>
+      <article class="card">
+        <h3>脚跟干裂与边缘粗糙</h3>
+        <p>脚跟皮脂腺少，干燥时容易形成环状裂纹。护理顺序是先软化、后保湿、再封包，避免用刀片直接削切。日常穿露跟鞋时更要注意脚跟摩擦与水分流失。</p>
+      </article>
+      <article class="card">
+        <h3>脚掌内侧中段酸胀</h3>
+        <p>内侧纵弓偏高时，中段缓冲区域较窄，行走时间增加后容易酸胀。训练上以滚球放松与短足练习为主，鞋垫选择覆盖足弓过渡区的款式。</p>
+      </article>
+      <article class="card">
+        <h3>脚掌前部刺痛与趾间摩擦</h3>
+        <p>前脚掌空间不足时，跖骨头下方容易产生刺痛感。换用宽楦鞋头、减少高跟行走时间、加强脚趾展开训练，通常能在数周内让脚掌感觉更舒展。</p>
+      </article>
+    </div>
+    <p style="margin-top:1.6rem">建议把脚掌检查固定为每周一次的例行事项：观察皮肤颜色、角质厚度、趾间湿度与鞋底磨损位置。连续记录四到六周后，你会更容易发现哪类活动、哪种鞋款会让脚掌负担加重，从而做出更精准的调整。</p>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" aria-labelledby="faq-title">
+  <div class="wrap">
+    <span class="eyebrow">常见问题</span>
+    <h2 id="faq-title">关于脚掌的常见疑问</h2>
+    <div class="faq">
+      <details class="item" open>
+        <summary>脚掌硬茧需要定期处理吗？</summary>
+        <div class="answer">硬茧是压力与摩擦的结果，处理频率应随压力来源的改善而降低。先调整鞋垫与步态，再配合温水软化与轻搓；不要一次性削得过薄，避免皮肤失去保护层后更敏感。</div>
+      </details>
+      <details class="item">
+        <summary>扁平脚掌还能做训练吗？</summary>
+        <div class="answer">可以。训练重点放在脚趾展开、短足练习与单脚稳定上，目标是提高脚掌对地面的控制力，而不是强行改变骨骼形态。训练过程中以不出现持续疼痛为准。</div>
+      </details>
+      <details class="item">
+        <summary>赤脚行走对脚掌有帮助吗？</summary>
+        <div class="answer">在安全、干净的平整地面短时间赤脚行走，有助于脚掌感知地面并激活足底小肌群。但不要突然从厚底鞋切换到长时间赤脚，建议每天从 5 到 10 分钟开始，逐渐增加。</div>
+      </details>
+      <details class="item">
+        <summary>脚掌护理多久能看到变化？</summary>
+        <div class="answer">保湿与角质护理通常在 2 至 3 周出现肉眼可见的改善；足弓训练与步态调整需要 6 至 8 周的持续练习。建议用简单记录表跟踪皮肤状态与行走后的疲劳程度。</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" aria-labelledby="contact-title">
+  <div class="wrap">
+    <span class="eyebrow">预约咨询</span>
+    <h2 id="contact-title">开始一次脚掌评估</h2>
+    <p class="lead">如果你希望获得更贴合自身的脚掌护理建议，可以预约一次线下评估。我们会记录你的脚印形态、鞋底磨损与日常活动量，再给出可执行的护理与训练安排。</p>
+    <div class="grid g3" style="margin-top:1.4rem">
+      <article class="card">
+        <h3>评估时长</h3>
+        <p>单次约 40 分钟，包含脚印观察、鞋履检查与动作演示，适合首次了解脚掌状态的人群。</p>
+      </article>
+      <article class="card">
+        <h3>跟进方式</h3>
+        <p>评估后提供 8 周护理节奏表，每两周可反馈一次脚掌感受，便于及时调整训练强度。</p>
+      </article>
+      <article class="card">
+        <h3>到店准备</h3>
+        <p>请穿着日常最常穿的两双鞋，并提前 30 分钟不要久站，便于观察脚掌真实状态。</p>
+      </article>
+    </div>
+    <div class="action-bar">
+      <button class="btn btn-primary" id="bookBtn" type="button">填写预约意向</button>
+    </div>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>脚掌</h4>
+        <p>脚掌健康养护中心，围绕脚掌护理、足弓训练与鞋履适配，提供可长期执行的日常养护方案。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#intro">认识脚掌</a></li>
+          <li><a href="#care">护理方法</a></li>
+          <li><a href="#train">足弓训练</a></li>
+          <li><a href="#shoes">鞋履适配</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>养护专题</h4>
+        <ul>
+          <li><a href="#care">脚跟干裂护理</a></li>
+          <li><a href="#care">前脚掌减压</a></li>
+          <li><a href="#faq">脚掌常见疑问</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>开放时间</h4>
+        <ul>
+          <li>周一至周六 09:30—19:00</li>
+          <li>周日 10:00—17:00</li>
+          <li>预约评估请提前一天</li>
+        </ul>
+      </div>
+    </div>
+    <p class="copy">© 2026 脚掌健康养护中心 · 脚掌护理与足弓训练指南 · 内容仅供日常养护参考</p>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">预约意向登记</h3>
+    <p id="modalBody">请通过线下方式登记你的脚掌评估需求：说明常穿的鞋款、每日行走时长以及脚掌最不适的部位。我们会在一个工作日内回复可预约时段。</p>
+    <p><strong>提示：</strong>脚掌护理与训练需要循序渐近，如出现持续疼痛或皮肤破损，请先咨询专业人员。</p>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"Organization",
+      "name":"脚掌健康养护中心",
+      "url":"https://example.com/",
+      "description":"专注脚掌护理、足弓训练与鞋履适配的脚掌健康养护中心。",
+      "areaServed":"CN",
+      "brand":{"@type":"Brand","name":"脚掌"}
+    },
+    {
+      "@type":"WebSite",
+      "name":"脚掌",
+      "url":"https://example.com/",
+      "inLanguage":"zh-CN",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://example.com/search?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"脚掌硬茧需要定期处理吗？","acceptedAnswer":{"@type":"Answer","text":"硬茧是压力与摩擦的结果，先调整鞋垫与步态，再配合温水软化与轻搓，不要一次性削得过薄。"}},
+        {"@type":"Question","name":"扁平脚掌还能做训练吗？","acceptedAnswer":{"@type":"Answer","text":"可以。训练重点放在脚趾展开、短足练习与单脚稳定上，提高脚掌对地面的控制力。"}},
+        {"@type":"Question","name":"赤脚行走对脚掌有帮助吗？","acceptedAnswer":{"@type":"Answer","text":"在安全平整地面短时间赤脚行走有助于脚掌感知地面，每天从 5 到 10 分钟开始逐渐增加。"}}
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',String(open));
+    navToggle.textContent=open?'✕':'☰';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰';
+    }
+  });
+
+  /* 导航高亮 */
+  var links=Array.prototype.slice.call(document.querySelectorAll('nav a'));
+  var sections=links.map(function(a){return document.querySelector(a.getAttribute('href'));}).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          links.forEach(function(a){a.classList.remove('active');});
+          var act=links.find(function(a){return a.getAttribute('href')==='#'+en.target.id;});
+          if(act){act.classList.add('active');}
+        }
+      });
+    },{rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){io.observe(s);});
+  }
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 护理内容筛选 + 搜索 */
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#careGrid .card'));
+  var searchInput=document.getElementById('careSearch');
+  var hint=document.getElementById('careHint');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var tags=card.getAttribute('data-tags')||'';
+      var text=(card.textContent||'').toLowerCase();
+      var matchFilter=(currentFilter==='all')||tags.indexOf(currentFilter)>-1;
+      var matchQuery=!q||text.indexOf(q)>-1||tags.indexOf(q)>-1;
+      var show=matchFilter&&matchQuery;
+      card.classList.toggle('hide',!show);
+      if(show){visible++;}
+    });
+    var label=currentFilter==='all'?'全部':(chips.find(function(c){return c.dataset.filter===currentFilter;})||{}).textContent;
+    hint.textContent=visible===0
+      ? '没有匹配的脚掌护理内容，试试更换关键词或标签。'
+      : '当前显示「'+label+'」相关 '+visible+' 项脚掌护理内容。';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      currentFilter=chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  /* 点赞 */
+  var likeBtn=document.getElementById('likeBtn');
+  var likeCount=document.getElementById('likeCount');
+  var likeNum=128;
+  likeBtn.addEventListener('click',function(){
+    var pressed=likeBtn.getAttribute('aria-pressed')==='true';
+    likeNum+=pressed?-1:1;
+    likeBtn.setAttribute('aria-pressed',String(!pressed));
+    likeBtn.classList.toggle('liked',!pressed);
+    likeCount.textContent=String(likeNum);
+    showToast(pressed?'已取消点赞':'感谢你的认可，脚掌内容已点赞');
+  });
+
+  /* 收藏 */
+  var saveBtn=document.getElementById('saveBtn');
+  saveBtn.addEventListener('click',function(){
+    var pressed=saveBtn.getAttribute('aria-pressed')==='true';
+    saveBtn.setAttribute('aria-pressed',String(!pressed));
+    saveBtn.classList.toggle('saved',!pressed);
+    saveBtn.textContent=pressed?'☆ 收藏本页':'★ 已收藏';
+    showToast(pressed?'已取消收藏':'已收藏到你的养护清单');
+  });
+
+  /* 复制链接 */
+  var copyBtn=document.getElementById('copyBtn');
+  copyBtn.addEventListener('click',function(){
+    var url=window.location.href;
+    function done(){showToast('页面链接已复制');}
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done,function(){fallbackCopy(url,done);});
+    }else{
+      fallbackCopy(url,done);
+    }
+  });
+  function fallbackCopy(text,cb){
+    var ta=document.createElement('textarea');
+    ta.value=text;ta.style.position='fixed';ta.style.opacity='0';
+    document.body.appendChild(ta);ta.select();
+    try{document.execCommand('copy');}catch(e){}
+    document.body.removeChild(ta);cb();
+  }
+
+  /* 分享 */
+  var shareBtn=document.getElementById('shareBtn');
+  shareBtn.addEventListener('click',function(){
+    var data={title:'脚掌护理与足弓训练指南',text:'推荐一个脚掌护理与足弓训练的实用页面',url:window.location.href};
+    if(navigator.share){
+      navigator.share(data).catch(function(){});
+      showToast('已调起分享面板');
+    }else{
+      showToast('可复制链接后分享给朋友');
+    }
+  });
+
+  /* 弹窗 */
+  var modal=document.getElementById('modal');
+  var modalClose=document.getElementById('modalClose');
+  var bookBtn=document.getElementById('bookBtn');
+  var modalTitle=document.getElementById('modalTitle');
+  var modalBody=document.getElementById('modalBody');
+  function openModal(title,body){
+    modalTitle.textContent=title;
+    modalBody.textContent=body;
+    modal.classList.add('open');
+    modalClose.focus();
+  }
+  bookBtn.addEventListener('click',function(){
+    openModal('预约意向登记','请通过线下方式登记你的脚掌评估需求：说明常穿的鞋款、每日行走时长以及脚掌最不适的部位。我们会在一个工作日内回复可预约时段。');
+  });
+  modalClose.addEventListener('click',function(){modal.classList.remove('open');});
+  modal.addEventListener('click',function(e){if(e.target===modal){modal.classList.remove('open');}});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'){modal.classList.remove('open');}});
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
